@@ -1,0 +1,11 @@
+precision mediump float; // 显式声明精度
+
+varying mediump vec3 v_vColor;   // 从顶点着色器接收的颜色
+varying mediump vec2 v_vTexCoord; // 从顶点着色器接收的纹理坐标
+
+uniform sampler2D u_Texture; // 纹理采样器
+
+void main() {
+    vec4 texColor = texture2D(u_Texture, v_vTexCoord);
+    gl_FragColor = vec4(v_vColor * texColor.rgb, texColor.a);
+}

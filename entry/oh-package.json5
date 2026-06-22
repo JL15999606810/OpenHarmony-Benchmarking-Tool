@@ -1,0 +1,11 @@
+{
+  "name": "render_testing",
+  "version": "1.0.0",
+  "description": "Please describe the basic information.",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "librender_testing.so": "file:./src/main/cpp/types/librender_testing"
+  }
+}

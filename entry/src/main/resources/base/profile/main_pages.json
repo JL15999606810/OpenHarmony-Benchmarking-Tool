@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/test_2d",
+    "pages/test_3d",
+    "pages/results"
+  ]
+}

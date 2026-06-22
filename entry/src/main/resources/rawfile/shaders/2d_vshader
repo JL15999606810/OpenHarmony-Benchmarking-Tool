@@ -1,0 +1,16 @@
+attribute vec3 aPos;       // 顶点位置
+attribute vec3 aColor;     // 顶点颜色
+attribute vec2 aTexCoord;  // 顶点纹理坐标
+
+varying mediump vec4 v_vPosition; // 顶点变量，用于传递到片段着色器
+varying mediump vec3 v_vColor;
+varying mediump vec2 v_vTexCoord;
+
+uniform mediump float scrollOffset; // 滚动偏移量
+
+void main() {
+    v_vPosition = vec4(aPos, 1.0); // 将顶点坐标转换为 vec4，添加一个 w 分量为 1.0
+    v_vColor = aColor;
+    v_vTexCoord = aTexCoord + vec2(scrollOffset, 0.0);
+    gl_Position = vec4(aPos, 1.0); // 设置裁剪空间位置
+}
